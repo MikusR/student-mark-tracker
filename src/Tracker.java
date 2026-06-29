@@ -20,7 +20,7 @@ public class Tracker {
         for (int mark : marks) {
             sum += mark;
         }
-        return (int) (sum / marks.length);
+        return (sum / marks.length);
     }
 
     public static void printMarks(int[][] marks) {
