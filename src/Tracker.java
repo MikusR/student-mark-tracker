@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class Tracker {
     public static void main(String[] args) {
         int[][] STUDENT_MARKS = {
